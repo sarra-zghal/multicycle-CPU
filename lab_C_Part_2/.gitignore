@@ -1,11 +1,21 @@
 
 
-#/*
-# Ignore build artifacts and simulation output
-#verilog/out/
-#verilog/obj_dir/
-#*.vcd
-#*.log
-#*.bin
-#*/
 
+# Ignore build artifacts and simulation output
+**/out/
+**/obj_dir/
+verilog/out/gecko
+verilog/out/gecko.bin
+
+# Simulation Waveforms and Logs
+*.vcd
+*.log
+log.txt
+flags.txt
+
+# Dependency files
+*.d
+*.o
+
+# OS specific
+.DS_Store
