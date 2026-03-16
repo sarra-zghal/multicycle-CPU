@@ -2,8 +2,8 @@
 
 
 # Ignore build artifacts and simulation output
-**/out/
-**/obj_dir/
+verilog/out/
+verilog/obj_dir/
 verilog/out/gecko
 verilog/out/gecko.bin
 
