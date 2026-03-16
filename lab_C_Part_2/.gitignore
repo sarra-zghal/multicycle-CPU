@@ -1,0 +1,11 @@
+
+
+#/*
+# Ignore build artifacts and simulation output
+#verilog/out/
+#verilog/obj_dir/
+#*.vcd
+#*.log
+#*.bin
+#*/
+
